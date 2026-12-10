@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-labelledby="title">
+  <title id="title">Biểu tượng DaNang PC</title>
+  <defs><linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0f2f74"/></linearGradient></defs>
+  <rect x="14" y="14" width="60" height="60" rx="17" fill="url(#chip)"/>
+  <g fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-width="3"><path d="M31 8v6M44 8v6M57 8v6M31 74v6M44 74v6M57 74v6M8 31h6M8 44h6M8 57h6M74 31h6M74 44h6M74 57h6"/><path d="M25 49c5-12 10-17 19-17s14 5 19 17M26 49h36M28 56c9-5 23-5 32 0M29 62c8-4 22-4 30 0" stroke="#fff" stroke-width="2.6"/><path d="M44 29v-5l5-4 5 4" stroke="#fbbf24" stroke-width="2.6"/></g>
+  <circle cx="49" cy="24" r="2" fill="#fbbf24"/>
+</svg>

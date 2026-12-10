@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">Storage</title><desc id="desc">Category product placeholder for DaNang PC</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#f8fafc"/></linearGradient><linearGradient id="bar" x1="0" x2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="720" height="520" rx="30" fill="url(#bg)"/><circle cx="618" cy="90" r="100" fill="#0f766e" opacity=".08"/><rect x="34" y="30" width="652" height="460" rx="24" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="68" y="88" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#0f766e">DANANG PC  /  SSD</text><rect x="68" y="106" width="584" height="5" rx="3" fill="url(#bar)"/>
+<rect x="268" y="145" width="184" height="190" rx="20" fill="#0f172a"/><rect x="292" y="169" width="136" height="142" rx="14" fill="#164e63"/><rect x="310" y="190" width="96" height="60" rx="8" fill="#38bdf8"/><circle cx="327" cy="281" r="7" fill="#e0f2fe"/><circle cx="371" cy="281" r="7" fill="#e0f2fe"/><circle cx="393" cy="281" r="7" fill="#e0f2fe"/>
+<text x="360" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#0f172a">Storage</text><text x="360" y="442" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#64748b">Replace with a real product photo when available</text>
+</svg>

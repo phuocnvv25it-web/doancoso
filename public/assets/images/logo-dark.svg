@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 88" role="img" aria-labelledby="title desc">
+  <title id="title">DaNang PC</title>
+  <desc id="desc">Chip máy tính cách điệu cùng đường nét cầu và sóng biển Đà Nẵng</desc>
+  <defs><linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0f2f74"/></linearGradient></defs>
+  <g transform="translate(4 4)">
+    <rect x="10" y="10" width="60" height="60" rx="17" fill="url(#chip)"/>
+    <g fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-width="3"><path d="M27 4v6M40 4v6M53 4v6M27 70v6M40 70v6M53 70v6M4 27h6M4 40h6M4 53h6M70 27h6M70 40h6M70 53h6"/><path d="M21 45c5-12 10-17 19-17s14 5 19 17M22 45h36M24 52c9-5 23-5 32 0M25 58c8-4 22-4 30 0" stroke="#fff" stroke-width="2.6"/><path d="M40 25v-5l5-4 5 4" stroke="#fbbf24" stroke-width="2.6"/></g>
+    <circle cx="45" cy="20" r="2" fill="#fbbf24"/>
+  </g>
+  <text x="94" y="47" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="-.8">DaNang <tspan fill="#7dd3fc">PC</tspan></text>
+  <text x="96" y="68" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.05">LINH KIỆN • CÔNG NGHỆ • ĐÀ NẴNG</text>
+</svg>
